@@ -9,8 +9,8 @@
 	<script src="lib/jquery.preventTextOrphans.min.js"></script>
 	<script>
 		$(document).ready(function() {
-			$(".enabled").preventTextOrphans();
-			$(".minimum").preventTextOrphans({ minimum: 3 });
+			$(".enable-pto").preventTextOrphans();
+			$(".enable-pto.minimum").preventTextOrphans({ minimum: 3 });
 		});
 	</script>
 </head>
@@ -25,10 +25,10 @@
 		<h2>Let Us Know What You Think</h2>
 		<hr />
 		<p>With <code>preventTextOrphans()</code> enabled, default options:</p>
-		<h2 class="enabled">Let Us Know What You Think</h2>
+		<h2 class="enable-pto">Let Us Know What You Think</h2>
 		<hr />
 		<p>With <code>preventTextOrphans()</code> enabled, passing <code>{ minimum: 3 }</code>:</p>
-		<h2 class="minimum">Let Us Know What You Think</h2>
+		<h2 class="enable-pto minimum">Let Us Know What You Think</h2>
 	</div>
 </body>
 </html>

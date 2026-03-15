@@ -38,7 +38,7 @@ hr::after {
 	left: 0;
 	right: 0;
 }
-.no-wrap {
+.text-nowrap{
 	white-space: nowrap;
 }
 .content {
