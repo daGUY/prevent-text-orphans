@@ -17,7 +17,7 @@ Include jQuery and the `jquery.preventTextOrphans.min.js` plugin in your HTML:
 </head>
 ```
 
-Ensure that your stylesheet contains a CSS class that disables text wrapping. The plugin uses `.text-nowrap` by default to match Bootstrap's nomenclature, but this can be changed to match your project:
+Ensure that your stylesheet contains a CSS class that disables text wrapping. The plugin uses `.text-nowrap` by default to match Bootstrap's nomenclature, but this can be customized to match your project:
 
 ```css
 .text-nowrap {
